@@ -4,7 +4,7 @@
 
 #### --- Opgave 1.1: Find data --- ####
 # Step 1: Indlæse data med readxl pakke
-boligsiden_rå <- read.csv2("boligsiden.csv")
+boligsiden_rå <- read.csv2("Materiale/boligsiden.csv")
 
 
 # Step 2: Ordne data
