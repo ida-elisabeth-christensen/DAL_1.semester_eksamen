@@ -396,7 +396,7 @@ ggplot(df_model, aes(x = År)) +
     name = "Forbrugertillid, gns. juli-september",
     sec.axis = sec_axis(~ . / scale_factor, name = "Vækst i julehandlen, %", breaks = seq(-8, 8, 2))   #flere tal på højre akse
   ) +
-  scale_fill_manual(values = c("OP" = "#6AA84F", "NED" = "#E06666")) +
+  scale_fill_manual(values = c("OP" = "#E09", "NED" = "#E05")) +
   labs(
     title = "Forbrugertillid og julehandel, 2000-2025",
     subtitle = "Sort linje = forbrugertillid (venstre akse) · søjler = vækst i julehandlen (højre akse)",

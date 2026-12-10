@@ -89,7 +89,7 @@ table(by3_samlet$bykategori)
 
 #### --- Opgave 1.3 --- ####
 # Indlæse renset boligsien data fra OLA 1.
-source("Materiale/OLA 1, opg. 2.R")
+source("OLA 1, opg. 2.R")
 
 # Merge de to datasæt i et nyt samlet datasæt
 samlet_df <- merge(

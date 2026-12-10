@@ -9,7 +9,7 @@ library(scales)
 
 # Rense data
 #Indhente data fra opgave 1
-source("OLA 1 - eksamen/OLA 1, opg. 1.R")
+source("OLA 1, opg. 1.R")
 
 # Subsette ren datasæt
 boligsiden_renSub <- boligsiden_ren
